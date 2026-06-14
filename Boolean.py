@@ -18,6 +18,8 @@ print(bool())  # False (empty value)
 print(bool(""))  # False (empty string)
 print(bool(None))  # False (None value)
 
+
+
 # 2- Functions (bool(), any(), all(), isinstance(), etc.)
 email = ""
 phone = "750-123-4567"
